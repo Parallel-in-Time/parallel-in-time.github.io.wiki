@@ -13,7 +13,7 @@
 
 ## Where to Add Content
 
-With the exception of a few files, all content is written with [Markdown](http://daringfireball.net/projects/markdown/) syntax and a couple of [Liquid Tags](jekyllrb.com/docs/templates/index.html). For a list of supported tags see [ToDo]().
+With the exception of a few files, all content is written with [Markdown](http://daringfireball.net/projects/markdown/) syntax and a couple of [Liquid Tags](jekyllrb.com/docs/templates/index.html). For a list of supported tags see [[Supported Liquid Tags]].
 
 The site is ordered into a few general topics: **Events**, **Groups**, **Projects**, **Codes** and **News**.
 
