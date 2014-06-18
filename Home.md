@@ -6,10 +6,11 @@
 2. clone your fork
 3. checkout the `source` branch
 4. create a feature branch `my-awesome-new-content` or `fix-anoying-typo`
-4. add or edit your awesome content or fix a typo you found
-5. add and commit your changes
-6. create a pull request (PR) against the [`source` branch](https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source)
-7. wait for one of the admins to merge your PR and see your content online
+5. read [[Creating New Pages]]
+6. add or edit your awesome content or fix a typo you found
+7. add and commit your changes
+8. create a pull request (PR) against the [`source` branch](https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source)
+9. wait for one of the admins to merge your PR and see your content online
 
 ## Where to Add Content
 
