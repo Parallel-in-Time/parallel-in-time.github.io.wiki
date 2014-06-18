@@ -6,7 +6,7 @@
 2. clone your fork
 3. checkout the `source` branch
 4. create a feature branch `my-awesome-new-content` or `fix-anoying-typo`
-5. read [[Creating New Pages]]
+5. read [[Creating New Pages or News]]
 6. add or edit your awesome content or fix a typo you found
 7. add and commit your changes
 8. create a pull request (PR) against the [`source` branch](https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source)
@@ -30,7 +30,7 @@ Each of these topics has an own directory where to put new content and certain t
 | News     | [`_posts`][posts]                       | `news_post`              |
 | Projects | [`_projects`][projects]                 | `project_page`           |
 
-Read about the short and few details on [[Creating New Pages]].
+Read about the short and few details on [[Creating New Pages or News]].
 
 [codes]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_codes
 [events_past]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_events_past
