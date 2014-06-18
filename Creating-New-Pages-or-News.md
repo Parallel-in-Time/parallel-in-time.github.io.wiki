@@ -30,6 +30,22 @@ Some pages can have a `short_desc` field.
 The text entered here will show up on the overview pages, e.g. for projects or groups.
 
 
+## News Post
+
+Copy the [`news post template`][news_post_template] into the [`_posts`][news_dir] folder, rename it to be a `.markdown` file while complying with the [naming convention][naming_convention] and fill in its content appropriately.
+
+The YAML field `categories` is either empty or a list of keywords for this news entry.
+They will show up at the end of the news post and link to other news entries with the same category.
+
+Within the content of the news post, you can use one separator `<!--more-->` to indicate the end of the teaser.
+Usually, the teaser is the first paragraph and should end with this separator.
+On the [news index][news_index] page only the teaser will be shown and the whole news post if no separator has been used.
+
+[news_dir]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_posts
+[news_post_template]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_templates/news_post
+[news_index]: http://parallel-in-time.github.io/news/index.html
+
+
 ## Code Page
 
 Code pages, those which show up in `parallel-in-time.github.io/codes/`, reside in the [`_codes`][code_dir] folder.
@@ -46,9 +62,25 @@ The `github_repo` YAML field must be of the form `<username>/<repo>` as given by
 [code_index]: http://parallel-in-time.github.io/codes/index.html
 
 
-### Event Page
+## Event Page
 
-See [[Creating Events]].
+The events are split up into two groups: **upcoming** and **past**.
+
+### Creating a New Event (_past_ or _upcoming_)
+
+To add a new event (_upcoming_ or _past_), copy the appropriate template ([`event past template`][event_past_template] or [`event past template`][event_past_template]) into the corresponding folder ([`_events_past`][event_past_dir] or [`_events_upcoming`][event_upcoming_dir]), rename it to be a `.markdown` file while complying with the [naming convention][naming_convention] and fill it with your content accordingly.
+It will automatically/-magically show up on the [events index page][event_index] and as a link in the navigation drop down.
+
+### Moving an Event from `upcoming` to `past`
+
+Just move the `.markdown` file from [`_events_upcoming`][event_upcoming_dir] to [`_events_past`][event_past_dir] and change the `subnavbar` YAML field in it from `Upcoming` to `Past` as well as in the field `permalink` replace `upcoming` by `past`.  
+That's it.
+
+[event_past_template]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_templates/event_past_page
+[event_upcoming_template]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_templates/event_upcoming_page
+[event_past_dir]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_events_past
+[event_upcoming_dir]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_events_upcoming
+[event_index]: http://parallel-in-time.github.io/events/index.html
 
 
 ## Group Page
@@ -85,3 +117,6 @@ It will automatically/-magically show up on the [projects index page][project_in
 [project_dir]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_projects
 [project_template]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_templates/project_page
 [project_index]: http://parallel-in-time.github.io/projects/index.html
+
+
+[naming_convention]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/wiki#events-past-and-upcoming-and-news
