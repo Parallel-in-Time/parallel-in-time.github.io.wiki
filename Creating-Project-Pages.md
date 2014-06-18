@@ -1,4 +1,4 @@
-Project pages, those which show up in `parallel-in-time.github.io/projects/`, reside in the [`_projects`][projects_dir] folder.
+Project pages, those which show up in `parallel-in-time.github.io/projects/`, reside in the [`_projects`][project_dir] folder.
 To add a new project, copy the [`project template`][project_template] into this folder, rename to be a `.markdown` file and fill it with your content accordingly.
 It will automatically/-magically show up on the [project's index page][project_index] and as a link in the navigation drop down.
 
