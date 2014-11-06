@@ -1,16 +1,16 @@
 ## A little guide on how to get your awesome content onto parallel-in-time.github.io
 
-### General Workflow
+### Providing your own content: General workflow
 
-1.  [fork the repository](https://github.com/Parallel-in-Time/parallel-in-time.github.io/fork)
-2. clone your fork
-3. checkout the `source` branch
-4. create a feature branch `my-awesome-new-content` or `fix-anoying-typo`
-5. read [[Creating New Pages or News]]
-6. add or edit your awesome content or fix a typo you found
-7. add and commit your changes
-8. create a pull request (PR) against the [`source` branch](https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source)
-9. wait for one of the admins to merge your PR and see your content online
+1.  [Fork the repository](https://github.com/Parallel-in-Time/parallel-in-time.github.io/fork)
+2. Clone your fork
+3. Checkout the `source` branch
+4. Create a feature branch `my-awesome-new-content` or `fix-anoying-typo`
+5. Read [[Creating New Pages or News]]. If you are not familiar with markdown, just look at existing entries.
+6. Add or edit your awesome content or fix a typo you found
+7. Add and commit your changes
+8. Create a pull request (PR) against the [`source` branch](https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source)
+9. Wait for one of the admins to merge your PR and see your content online
 
 ### Where to Add Content
 
