@@ -2,6 +2,8 @@
 
 ### Providing your own content: General workflow
 
+If you don't have one yet, create a GitHub account.
+
 1.  [Fork the repository](https://github.com/Parallel-in-Time/parallel-in-time.github.io/fork)
 2. Clone your fork
 3. Checkout the `source` branch
