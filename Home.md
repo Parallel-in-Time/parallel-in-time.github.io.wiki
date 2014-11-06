@@ -1,4 +1,4 @@
-## A little guide on how to get your awesome content onto parallel-in-time.github.io
+## Contributing to parallel-in-time.github.io
 
 ### Providing your own content: General workflow
 
