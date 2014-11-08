@@ -8,7 +8,7 @@ If you don't have one yet, create a GitHub account.
 2. [Clone](http://git-scm.com/docs/git-clone) your fork. You can copy the link from your fork's GitHub page: The entry looks like 'Clone this wiki locally' on the right.
 3. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch
 4. [Create](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) a feature branch `my-awesome-new-content` or `fix-annoying-typo`
-5. Read [[Creating New Pages or News]]. If you are not familiar with markdown, just look at existing entries.
+5. Read [[Creating New Pages or News]]. If you are not familiar with markdown, just look at existing entries: It is easy.
 6. Add or edit your awesome content or fix a typo you found
 7. [Add](http://git-scm.com/docs/git-add) and [commit](http://git-scm.com/docs/git-commit) your changes, then [push](http://git-scm.com/docs/git-push) them to your forked repository on GitHub.
 8. Create a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) against the [`source` branch](https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source)
