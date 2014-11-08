@@ -5,8 +5,8 @@
 If you don't have one yet, create a GitHub account.
 
 1.  [Fork the repository](https://github.com/Parallel-in-Time/parallel-in-time.github.io/fork)
-2. [Clone](http://git-scm.com/docs/git-clone) your fork. You can copy the link from your fork's GitHub page: The entry looks like ''Clone this wiki locally'' on the right.
-3. Checkout the `source` branch
+2. [Clone](http://git-scm.com/docs/git-clone) your fork. You can copy the link from your fork's GitHub page: The entry looks like 'Clone this wiki locally' on the right.
+3. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch
 4. Create a feature branch `my-awesome-new-content` or `fix-annoying-typo`
 5. Read [[Creating New Pages or News]]. If you are not familiar with markdown, just look at existing entries.
 6. Add or edit your awesome content or fix a typo you found
