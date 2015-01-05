@@ -10,4 +10,4 @@ There are two commands you need to execute to deploy the site to GitHub Pages.
 
         octopress deploy
 
-   This command needs push access to the `master` branch of Parallel-in-Time/parallel-in-time.github.io.
+   This command needs push access to the `master` branch of [Parallel-in-Time/parallel-in-time.github.io](https://github.com/Parallel-in-Time/parallel-in-time.github.io).
