@@ -71,3 +71,8 @@ The actual Markdown-formatted content follows after the header.
 ### Testing the Site Locally
 
 See [[Testing Locally]].
+
+
+### Dear Future Maintainer
+
+In case our [Jenkins Server](https://pint.fz-juelich.de/ci/view/Website/job/PARALLEL_IN_TIME_WEBSITE/) building and deploying the site currently, has reached the digital nirvana, look at [[Deploying The Site]] for instructions to deploy updates manually.
