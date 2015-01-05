@@ -12,12 +12,19 @@ We recommend using [RVM](rvm.io) for setting up and managing the Ruby environmen
         rvm use 1.9.3
         rvm gemset create pintorg
         rvm use 1.9.3@pintorg
-3. in the root of this repository on the `source` branch run
+
+4. in the root of this repository on the `source` branch run
 
         bundle install
+
+5. once in a while run (i.e. every month or so)
+
+        bundle update
+
+   to pick up updates of the installed and dependent gems.
 
 
 ## Testing Locally
 
 First activate your local Ruby environment with `rvm use 1.9.3@pintorg`.
-Then you can simply run `octopress serve --watch` and it will build the site, serve it at [localhost:4000](http://localhost:4000) and update whenever you change some files for immediate inspection in your favorite browser.
+Then you can simply run `jekyll serve --watch` and it will build the site, serve it at [localhost:4000](http://localhost:4000) and update whenever you change some files for immediate inspection in your favorite browser.
