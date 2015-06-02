@@ -34,6 +34,20 @@ For cross-linking other posts and pages on this site, use the `post_url` tag:
 [Details here](http://jekyllrb.com/docs/templates/#post-url).
 
 
+# Cite and List Publications
+
+Any publications listed in the main _BibTeX_ file in `_bibliography/pint.bib` can be used for citation on all pages and posts.
+
+    {% cite <IDENTIFIER> %}
+
+e.g. `{% cite Nievergelt1964 %}`.
+The _BibTeX_ identifier is also shown on the rendered HTML page in the grey box right of an entry.
+
+To list all cited publications at the end of the page, add
+
+    {% bibliography --cited %}
+
+
 # Include other HTML Files
 
 To include a file from the [`_includes`]() folder, simply use
