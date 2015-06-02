@@ -1,3 +1,6 @@
+Disclaimer:
+> This has been tested on Unix and Macs. We don't think it's going to work on Windows.
+
 ## Preparations
 
 You will need [Ruby](ruby-lang.org).
@@ -27,4 +30,5 @@ We recommend using [RVM](rvm.io) for setting up and managing the Ruby environmen
 ## Testing Locally
 
 First activate your local Ruby environment with `rvm use 1.9.3@pintorg`.
-Then you can simply run `jekyll serve --watch` and it will build the site, serve it at [localhost:4000](http://localhost:4000) and update whenever you change some files for immediate inspection in your favorite browser.
+Then you can simply run `jekyll serve --watch` and it will build the site, serve it at [localhost:4000](http://localhost:4000) (or [127.0.0.1:4000](http://127.0.0.1:4000)) and update whenever you change some files for immediate inspection in your favourite browser.  
+In case you altered the configuration files (i.e. `_config.yml`) or one of the custom Jekyll plugins (in `_plugins`) you will have to stop and restart `jekyll serve`.
