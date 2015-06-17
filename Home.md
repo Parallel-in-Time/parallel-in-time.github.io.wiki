@@ -4,7 +4,7 @@
 
 If you don't have one yet, create a GitHub account.
 
-1. If this is the first time you are contributing to the website: [Fork the repository](https://github.com/Parallel-in-Time/parallel-in-time.github.io/fork) . If you already forked the repository before, you may want to [sync your fork](https://help.github.com/articles/syncing-a-fork/) now.
+1. If this is the first time you are contributing to the website: [Fork the repository](https://github.com/Parallel-in-Time/parallel-in-time.github.io/fork) . If you already forked the repository before, you may want to [sync your fork](https://help.github.com/articles/syncing-a-fork/) now (be sure to sync both your master and source branches).
 2. [Clone](http://git-scm.com/docs/git-clone) your fork.  
    You can copy the link from your fork's GitHub page: The entry looks like 'Clone this wiki locally' on the right.
 3. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch.  
