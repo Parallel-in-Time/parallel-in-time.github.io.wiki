@@ -30,8 +30,19 @@ remote: Compressing objects: 100% (4/4), done.
 remote: Total 1631 (delta 0), reused 0 (delta 0), pack-reused 1627 Receiving objects: 100% (1631/1631), 1.80 MiB | 1.32 MiB/s, done.    
 Resolving deltas: 100% (814/814), done.   
 Checking connectivity... done.`
-2. Create and checkout a new branch which will contain your modifications: Type `git checkout -B add_method_awesome`. This creates a new branch named *add_method_awesome* and switches to it. You should see a message `Switched to a new branch 'add_method_awesome'`.
+2. Create and checkout a new branch which will contain your modifications: Type `git checkout -B add_method_awesome`. This creates a new branch named *add_method_awesome* and switches to it. You should see a message  
+`Switched to a new branch 'add_method_awesome'`.
 3. Now make your changes. For example, to create a new entry for your method, go into the subdirectory `_methods`, copy an existing entry, e.g. by typing `cp parareal.markdown awesome.markdown` and edit it.
+4. In order to see and test your changes, type `rvm use 2.1.5@pintorg` and then `jekyll serve --watch` in the root directory of your cloned repository. This will only work if you followed the steps under [[Testing locally]], however. You will see some messages and, if your website is build successfully, something like  
+`Server address: http://127.0.0.1:4000/  
+Server running... press ctrl-c to stop.`
+5. Switch to your browser and type `http://127.0.0.1:4000/` to see the website with your changes: In our example, a new entry called AWESOME (or whatever you wrote as *title* in the markdown file) should appear under *Methods*. You can now continue you edit your markdown files in another terminal - jekyll will continually update the locally delivered website - or throw an error message if you using something it can't understand (e.g. wrong syntax).
+6. Add and commit your changes: To stage a new or modified file for commit, type `git add filename`. For example, assume you created a file *awesome.markdown* in the *_methods* directory, type `git add _methods/awesome.markdown`.
+7. After adding some changes, you can commit using `git commit -m "some useful message"`. You should see something like  
+`[test ae27ce3] some useful message
+ 1 file changed, 14 insertions(+)
+ create mode 100644 _methods/awesome.markdown`
+
 
 ### Where to Add Content
 
