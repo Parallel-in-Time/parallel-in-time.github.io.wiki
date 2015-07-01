@@ -41,8 +41,11 @@ Server running... press ctrl-c to stop.`
 7. After adding some changes, you can commit using `git commit -m "some useful message"`. You should see something like  
 `[test ae27ce3] some useful message
  1 file changed, 14 insertions(+)
- create mode 100644 _methods/awesome.markdown`
-
+ create mode 100644 _methods/awesome.markdown`  
+You don't have to put all your changes into a single commit - on the contrary, it can be useful to commit many smaller changes. Just keep committing until you are satisfied with your modifications and additions.
+8. Now it is time to get your changes from your local machine to GitHub: Type `git push -u origin` to push your new branch to your forked repository. You should see a message similar to the one you got when cloning plus a line like  
+ `* [new branch]      add_method_awesome -> add_method_awesome`.
+9. When you now visit your forked repository on GitHub, you should be able to see your just committed branch and open a [pull request](https://help.github.com/articles/using-pull-requests/). This will signal the administrators that you have some content you would like to add to the website - we will check it and if it is okay, merge it (you should be notified by an email from GitHub once this happens). After merging, your changes should be quickly visible on the website. Thanks for contributing!
 
 ### Where to Add Content
 
