@@ -36,14 +36,14 @@ Checking connectivity... done.`
 4. In order to see and test your changes, type `rvm use 2.1.5@pintorg` and then `jekyll serve --watch` in the root directory of your cloned repository. This will only work if you followed the steps under [[Testing locally]], however. You will see some messages and, if your website is build successfully, something like  
 `Server address: http://127.0.0.1:4000/  
 Server running... press ctrl-c to stop.`
-5. Switch to your browser and type `http://127.0.0.1:4000/` to see the website with your changes: In our example, a new entry called AWESOME (or whatever you wrote as *title* in the markdown file) should appear under *Methods*. You can now continue you edit your markdown files in another terminal - jekyll will continually update the locally delivered website - or throw an error message if you using something it can't understand (e.g. wrong syntax).
+5. Switch to your browser and type `http://127.0.0.1:4000/` to see the website with your changes: In our example, a new entry called AWESOME (or whatever you wrote as *title* in the markdown file) should appear under *Methods*. You can now continue you edit your markdown files in another terminal - jekyll will continually update the locally delivered website - or throw an error message if you write something in your markdown files that jekyll can't understand (e.g. wrong syntax).
 6. Add and commit your changes: To stage a new or modified file for commit, type `git add filename`. For example, assume you created a file *awesome.markdown* in the *_methods* directory, type `git add _methods/awesome.markdown`. **Note:** In Git, you will have to stage modified files before every commit (in contrast to SVN) or use the `-a` flag when committing.
 7. After adding some changes, you can commit using `git commit -m "some useful message"`. You should see something like  
 `[test ae27ce3] some useful message
  1 file changed, 14 insertions(+)
  create mode 100644 _methods/awesome.markdown`  
 You don't have to put all your changes into a single commit - on the contrary, it can be useful to commit many smaller changes. Just keep committing until you are satisfied with your modifications and additions.
-8. Now it is time to get your changes from your local machine to GitHub: Type `git push -u origin` to push your new branch to your forked repository. You should see a message similar to the one you got when cloning plus a line like  
+8. Now it is time to get your changes (i.e. your new branch with all your commits) from your local machine to GitHub: Type `git push -u origin` to push your new branch to your forked repository. You should see a message similar to the one you got when cloning plus a line like  
  `* [new branch]      add_method_awesome -> add_method_awesome`.
 9. When you now visit your forked repository on GitHub, you should be able to see your just committed branch and open a [pull request](https://help.github.com/articles/using-pull-requests/). This will signal the administrators that you have some content you would like to add to the website - we will check it and if it is okay, merge it (you should be notified by an email from GitHub once this happens). After merging, your changes should be quickly visible on the website. Thanks for contributing!
 
