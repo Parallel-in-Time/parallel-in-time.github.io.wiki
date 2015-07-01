@@ -37,7 +37,7 @@ Checking connectivity... done.`
 `Server address: http://127.0.0.1:4000/  
 Server running... press ctrl-c to stop.`
 5. Switch to your browser and type `http://127.0.0.1:4000/` to see the website with your changes: In our example, a new entry called AWESOME (or whatever you wrote as *title* in the markdown file) should appear under *Methods*. You can now continue you edit your markdown files in another terminal - jekyll will continually update the locally delivered website - or throw an error message if you using something it can't understand (e.g. wrong syntax).
-6. Add and commit your changes: To stage a new or modified file for commit, type `git add filename`. For example, assume you created a file *awesome.markdown* in the *_methods* directory, type `git add _methods/awesome.markdown`.
+6. Add and commit your changes: To stage a new or modified file for commit, type `git add filename`. For example, assume you created a file *awesome.markdown* in the *_methods* directory, type `git add _methods/awesome.markdown`. **Note:** In Git, you will have to stage modified files before every commit (in contrast to SVN) or use the `-a` flag when committing.
 7. After adding some changes, you can commit using `git commit -m "some useful message"`. You should see something like  
 `[test ae27ce3] some useful message
  1 file changed, 14 insertions(+)
