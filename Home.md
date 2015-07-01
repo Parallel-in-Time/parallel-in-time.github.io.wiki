@@ -20,6 +20,9 @@ If you don't have one yet, create a GitHub account.
 8. Create a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) against the [`source` branch](https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source)
 9. Wait for one of the admins to merge your PR and see your content online
 
+### An example
+Assume you want to add a new entry for your method named AWESOME. You fork the repository using the button on Github as described above and you prepare your local compute by installing RVM and Ruby as described under [[Testing Locally]]. 
+
 ### Where to Add Content
 
 With the exception of a few files, all content is written with [Markdown](http://daringfireball.net/projects/markdown/) syntax and a couple of [Liquid Tags](jekyllrb.com/docs/templates/index.html). For a list of supported tags see [[Supported Liquid Tags]].
