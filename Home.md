@@ -29,7 +29,9 @@ remote: Counting objects: 1631, done.
 remote: Compressing objects: 100% (4/4), done.   
 remote: Total 1631 (delta 0), reused 0 (delta 0), pack-reused 1627 Receiving objects: 100% (1631/1631), 1.80 MiB | 1.32 MiB/s, done.    
 Resolving deltas: 100% (814/814), done.   
-Checking connectivity... done.`  
+Checking connectivity... done.`
+2. Create and checkout a new branch which will contain your modifications: Type `git checkout -B add_method_awesome`. This creates a new branch named *add_method_awesome* and switches to it. You should see a message `Switched to a new branch 'add_method_awesome'`.
+3. Now make your changes. For example, to create a new entry for your method, go into the subdirectory `_methods`, copy an existing entry, e.g. by typing `cp parareal.markdown awesome.markdown` and edit it.
 
 ### Where to Add Content
 
