@@ -23,13 +23,13 @@ If you don't have one yet, create a GitHub account.
 ### An example
 Assume you want to add a new entry for your method named AWESOME. You fork the repository using the button on Github as described above and you prepare your local compute by installing RVM and Ruby as described under [[Testing Locally]]. Then,
 
-1. Clone your forked repository to your local machine by typing `git clone URL` where you can copy&paste the URL from the GitHub page of your fork. It should look like `git@github.com:your_git_username/parallel-in-time.github.io.git` or `https://github.com/your_git_username/parallel-in-time.github.io.git` depending on whether you use SSH or HTTPS to clone. If successful, you should see something that looks like 
-  `remote: Counting objects: 1631, done.
-   remote: Compressing objects: 100% (4/4), done.
-   remote: Total 1631 (delta 0), reused 0 (delta 0), pack-reused 1627
-   Receiving objects: 100% (1631/1631), 1.80 MiB | 1.32 MiB/s, done.
-   Resolving deltas: 100% (814/814), done.
-   Checking connectivity... done.`
+1. Clone your forked repository to your local machine by typing `git clone URL` where you can copy&paste the URL from the GitHub page of your fork. It should look like `git@github.com:your_git_username/parallel-in-time.github.io.git` or `https://github.com/your_git_username/parallel-in-time.github.io.git` depending on whether you use SSH or HTTPS to clone. If successful, you should see something that looks like  
+  `Cloning into 'parallel-in-time.github.io'...  
+remote: Counting objects: 1631, done.  
+remote: Compressing objects: 100% (4/4), done.   
+remote: Total 1631 (delta 0), reused 0 (delta 0), pack-reused 1627 Receiving objects: 100% (1631/1631), 1.80 MiB | 1.32 MiB/s, done.    
+Resolving deltas: 100% (814/814), done.   
+Checking connectivity... done.`  
 
 ### Where to Add Content
 
