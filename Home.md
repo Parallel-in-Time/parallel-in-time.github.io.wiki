@@ -8,7 +8,7 @@ If you don't have one yet, create a GitHub account. In case you have never used 
 2. [Clone](http://git-scm.com/docs/git-clone) your fork.  
    You can copy the link from your fork's GitHub page: The entry looks like 'Clone this wiki locally' on the right.
 3. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch.  
-   :heavy_exclamation_mark: **Note:** You *never* directly modify the master branch. It is created automatically from the source branch.
+   :heavy_exclamation_mark: **Note:** You *never* directly modify the master branch. It is created automatically from the source branch. If you do not see folders like e.g. *_methods* (with a preceding underline) you are probably in the master branch.
 4. [Create](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) a feature branch `my-awesome-new-content` or `fix-annoying-typo`
 5. Add new content, fix existing or add missing publications.
    1. Read [[Creating New Pages or News]].  
