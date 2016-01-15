@@ -180,7 +180,7 @@ Each of these topics has an own directory where to put new content and certain t
 | News     | [`_posts`][posts]                       | `news_post`              |
 | Projects | [`_projects`][projects]                 | `project_page`           |
 
-Read about the short and few details on [[Creating New Pages or News]].
+Read about the short and few details on [[Creating Pages or News]].
 
 [codes]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_codes
 [events_past]: https://github.com/Parallel-in-Time/parallel-in-time.github.io/tree/source/_events_past
