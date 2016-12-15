@@ -2,6 +2,10 @@ Adding a new publication is as easy as adding another entry to a _BibTeX_ file.
 
 ## Steps for adding a new Publication
 
+**Note:** You can now also edit the [BibTex file](https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_bibliography/pint.bib) online (click the small pencil symbol) and use GitHub's online edit function.
+
+Otherwise, follow the ''classical'' procedure:
+
 The same steps apply as for adding new content.
 This [is described here](https://github.com/Parallel-in-Time/parallel-in-time.github.io/wiki).
 
