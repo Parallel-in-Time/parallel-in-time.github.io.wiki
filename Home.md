@@ -4,7 +4,7 @@ If you want to update an already existing page, you **do not** need to follow th
 
 Find out more here: https://help.github.com/articles/editing-files-in-your-repository. Dead simple, no more pull, branch, edit, add, commit, etc. Note that your changes will still be reviewed by a moderator, though.
 
-This applies only if the file (e.g. the [references](https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_bibliography/pint.bib) already exists. Otherwise, proceed with the guides provided here/below. 
+This applies only if the file (e.g. the [references](https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_bibliography/pint.bib)) already exists. Otherwise, proceed with the guides provided here/below. 
 
 ## Contributing to parallel-in-time.github.io
 
