@@ -1,4 +1,4 @@
-# NEW: Edit your page online 
+# NEW: Online editing
 
 If you want to update an already existing page, you **do not** need to follow the standard Github procedure. Instead, simply [browse the code](https://github.com/Parallel-in-Time/parallel-in-time.github.io) online to find the file you want to edit and click on `Edit this file` (pencil in the upper right corner of the file viewer). Please select `Create a new branch for this commit and start a pull request.` when you are done and **do not** try to push to `source` directly. 
 
