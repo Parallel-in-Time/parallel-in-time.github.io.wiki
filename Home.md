@@ -1,3 +1,11 @@
+# NEW: Edit your page online 
+
+If you want to update an already existing page, you **do not** need to follow the standard Github procedure. Instead, simply [browse the code](https://github.com/Parallel-in-Time/parallel-in-time.github.io) online to find the file you want to edit and click on `Edit this file` (pencil in the upper right corner of the file viewer). Please select `Create a new branch for this commit and start a pull request.` when you are done and **do not** try to push to `source` directly. 
+
+Find out more here: https://help.github.com/articles/editing-files-in-your-repository. Dead simple, no more pull, branch, edit, add, commit, etc. Note that your changes will still be reviewed by a moderator, though.
+
+This applies only if the file (e.g. the [references](https://github.com/Parallel-in-Time/parallel-in-time.github.io/blob/source/_bibliography/pint.bib) already exists. Otherwise, proceed with the guides provided here/below. 
+
 ## Contributing to parallel-in-time.github.io
 
 ### Getting Started - The General Workflow
