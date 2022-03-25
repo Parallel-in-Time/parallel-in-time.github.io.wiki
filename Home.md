@@ -134,7 +134,7 @@ Then,
    You should see something like
 
    ```
-  [feature/method-awesome ae27ce3] [methods] Method Awesome added
+   [feature/method-awesome ae27ce3] [methods] Method Awesome added
    1 file changed, 14 insertions(+)
    create mode 100644 _methods/method-awesome.md
    ```
