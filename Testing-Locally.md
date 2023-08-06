@@ -3,10 +3,10 @@ Disclaimer:
 
 ## Preparations
 
-You will need [Ruby](ruby-lang.org).
-We recommend using [RVM](rvm.io) for setting up and managing the Ruby environment for this site.
+You will need [Ruby](https://www.ruby-lang.org/en/).
+We recommend using [RVM](https://rvm.io/) for setting up and managing the Ruby environment for this site.
 
-1. install [RVM](rvm.io)
+1. install [RVM](https://rvm.io/rvm/install)
 
 2. install Ruby 2.2.1:
 
